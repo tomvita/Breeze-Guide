@@ -85,9 +85,14 @@ Hurt, `B--`. Hurt a little more, `B--`. Healed to full, `SAMEB`. In a test progr
 
     Breeze forgets the mark after each search. Do step 1 again before the next one.
 
+    !!! tip "Which file was it? Look at the picture"
+        Breeze keeps every step as its own file, with a picture of the game from when it was made. Press **+** until the button says **CapturedScreen=1**. The picture of the selected file is then shown behind the list, so you can see in which one the bar was full.
+
 === "Studio"
 
     A target's file changes with every step, so make **two** targets while the bar is full, with the same type, mode and range: one called `full`, which you never step, and one called `hp`. Then step only `hp`: choose the mode `SAMEB` or `B--`, type `full` in the value box and press **Step**.
+
+    Studio shows only the last step of a target, without a picture, so give your targets names that say what the game looked like.
 
 !!! warning "Only if full is always the same number"
     After a level-up, or with other equipment, full health is a different number, and `SAMEB` throws the right one away. Start again after such a change.
