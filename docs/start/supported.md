@@ -21,7 +21,15 @@ You may use Breeze on any other setup. But if something goes wrong there, try it
 
 Support is for games made for the Switch and released on it, exactly as released.
 
-A game somebody recompiled, ported or rebuilt to run on the Switch is not supported, even when it looks the same as the real one. Its code is different in every copy, so cheats, addresses and advice for the real game do not fit it, and nobody else can repeat your problem.
+Not supported, even when it looks the same as the real one:
+
+- **Switch 2 games made to run on a first Switch**, such as Pokémon Pokopia built with Ounce2NX or one of its many forks.
+- Games recompiled, ported or rebuilt from another system.
+- Copies somebody changed or repacked.
+
+**Why?** With a converted Switch 2 game, the console starts a small launcher, and the launcher then loads the game. Atmosphère and Breeze see the launcher's Build ID and address instead of the game's, so ordinary cheat files do not fit. What you have also depends on which tool, which version of it and which settings were used, and new versions come out every few days. Nobody else can repeat your problem.
+
+If you play one of these, ask the people who make the tool.
 
 ## Set it up
 
