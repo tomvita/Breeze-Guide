@@ -94,7 +94,9 @@ nav:
       - Find the code: further/watch.md
       - ASM cheats: further/asm.md
       - Reading cheat code: further/cheat-code.md
-  - Fix a problem: fix.md
+  - Get help:
+      - Fix a problem: fix.md
+      - Report a problem: report.md
   - Reference: reference.md
 
 extra:

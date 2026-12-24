@@ -1,0 +1,75 @@
+name: Something does not work
+description: A problem with Breeze, Breezehand, emuhost, pchost or Breeze Studio
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look in [Fix a problem](https://tomvita.github.io/Breeze-Guide/fix.html) first. [How to report](https://tomvita.github.io/Breeze-Guide/report.html) explains what to send.
+        **Everybody can read this report.** Do not post game files, keys, passwords or anything private.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options: [Breeze (Switch), Breezehand (Switch overlay), emuhost (emulator), pchost (PC game), Breeze Studio (PC), Cheat VM module (emulator)]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Which version of the tool?
+      description: The exact number, not "latest".
+      placeholder: beta129.11
+    validations: {required: true}
+  - type: input
+    id: game
+    attributes:
+      label: Game, game version and Build ID
+      description: "Breeze shows them in Game Information (Y on the main menu). Write \"none\" if it is not about a game."
+      placeholder: "Overcooked! 2, 1.0.0, A9C2FE9E764D064E"
+    validations: {required: true}
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does the game run?
+      options:
+        - A Switch
+        - A Switch emulator (name and version in "What happens")
+        - Windows
+        - It is not about a game
+    validations: {required: true}
+  - type: dropdown
+    id: supported
+    attributes:
+      label: On a Switch, did you try the supported setup?
+      description: "Official Atmosphère started with fusee, no added sysmodules except the gen2 fork, and an unchanged real Switch game. See https://tomvita.github.io/Breeze-Guide/start/supported.html"
+      options:
+        - Yes, and the problem is still there
+        - Yes, and the problem is gone there
+        - No, not yet
+        - Not on a Switch
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Every step, starting from when you started the game. Name the buttons you pressed.
+      placeholder: |
+        1. Started the game and loaded my save
+        2. Opened Breeze > ...
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes:
+      label: What happens, and what did you expect?
+      description: Copy any message word for word, or add a picture of the whole screen. Does it happen every time?
+    validations: {required: true}
+  - type: textarea
+    id: worked
+    attributes:
+      label: Did it ever work?
+      description: With an older version of the tool or the game, or with another game?
+  - type: textarea
+    id: files
+    attributes:
+      label: Files
+      description: "Drag them in here. On a Switch: /switch/Breeze/diagnostics.txt (Breeze > Diagnostics, ZR + R > Write to file, +), and after a crash the newest file in /atmosphere/crash_reports/. With emuhost or pchost: the text in its window. If it is about a cheat: the cheat file."

@@ -1,0 +1,21 @@
+name: The guide is wrong or unclear
+description: A step that does not match your screen, a missing explanation, a broken link
+labels: [documentation]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page and step?
+      placeholder: "Your first cheat: Breeze, step 3"
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or unclear?
+      description: If your screen looks different, say what you see or add a picture.
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Your version of the tool
+      placeholder: beta129.11

@@ -80,7 +80,7 @@ The safest way is a **second SD card**. Your usual card stays as it is.
 | Result | Meaning |
 |---|---|
 | The problem is gone | Something in your usual setup causes it. Put your extras back one at a time to find which. |
-| The problem is still there | [Ask for help](../fix.md#ask-for-help), and send the Diagnostics file |
+| The problem is still there | [Report it](../report.md), and send the Diagnostics file |
 
 To save that file, press **+** (**Write to file**) on the Diagnostics screen. It is written to `/switch/Breeze/diagnostics.txt` on the SD card.
 

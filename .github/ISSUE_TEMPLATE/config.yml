@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read this first - how to report a problem
+    url: https://tomvita.github.io/Breeze-Guide/report.html
+    about: What to check, what to send, and what we cannot help with.
+  - name: Ask for a cheat for a game
+    url: https://github.com/tomvita/MyNXCheats/issues
+    about: Requests for a new or updated cheat go there, not here.

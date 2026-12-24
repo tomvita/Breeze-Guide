@@ -74,4 +74,4 @@ This guide takes you from installing it to making cheats. Answer two questions a
 4. [Make it last](make/pointers.md)
 </div>
 
-Something not working? Go to [Fix a problem](fix.md). New to the names? See [The tools](start/tools.md) and [Words you will meet](start/words.md).
+Something not working? Go to [Fix a problem](fix.md), or [report it](report.md). New to the names? See [The tools](start/tools.md) and [Words you will meet](start/words.md).
