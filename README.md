@@ -1,6 +1,8 @@
 # Breeze Guide
 
-The tutorial for Breeze, Breezehand, emuhost, pchost and Breeze Studio: installing them, using cheats and making them. It is a website made from the Markdown files in `docs/`, and it is also packed as a zip that works without internet.
+The tutorial for Breeze, Breezehand, emuhost, pchost and Breeze Studio: installing them, using cheats and making them. **Read it here: https://tomvita.github.io/Breeze-Guide/** (test version, nothing to install).
+
+It is a website made from the Markdown files in `docs/`, and it is also packed as a zip that works without internet.
 
 It teaches the way through and links to the full documentation in [Breeze-Beta](https://github.com/tomvita/Breeze-Beta/tree/master/docs) for the details, so each fact is kept in one place.
 
@@ -26,6 +28,15 @@ Build and check everything (add `--links` to test the outside links too):
 ```
 
 This makes `site/` for the web and `dist/breeze_guide_offline.zip` for reading offline (unzip, then open `index.html`).
+
+Put it online (it goes to the `gh-pages` branch, which GitHub shows at the address above):
+
+```powershell
+.venv/Scripts/python tools/build.py
+.venv/Scripts/python -m ghp_import -n -p -m "Publish the site" site
+```
+
+`test_version` in `mkdocs.yml` turns the test banner on or off, together with the line that asks search engines not to list the site.
 
 ## Keep it right
 
