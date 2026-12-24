@@ -10,12 +10,24 @@ You may use Breeze on any other setup. But if something goes wrong there, try it
 |---|---|---|
 | Starting the console | **Fusee**: inject `fusee.bin` directly | Any other way, such as starting through hekate |
 | Custom firmware | The **official Atmosphère**, newest release, unchanged | Other firmware, ready-made packs, changed copies of Atmosphère |
-| Sysmodules | None, except Breeze's **gen2 fork** when you need it | Everything else, including overlays, FTP servers, HOME menu replacements and themes |
+| Sysmodules | Only those inside Atmosphère. To make cheats, also Breeze's [**gen2 fork**](#the-gen2-fork) | Everything else, including overlays, FTP servers, HOME menu replacements and themes |
 | Patches and mods | None | Extra patches, game mods, translations |
 | Breeze | The newest `Breeze.zip` | Older versions, copies from other sites or packs |
 | Game | A **real Switch game**, unchanged | [Recompiled and altered games](#real-switch-games-only) |
 
-**What is the gen2 fork?** Breeze's own version of one Atmosphère module, used to [find the code](../further/watch.md) that changes a value. You need it only for that, not to use cheats. Install it only from Breeze: **Settings > Install gen2 fork**, then restart the console the same way as before.
+## The gen2 fork
+
+This is Breeze's own version of one Atmosphère module. Whether you need it depends on what you do:
+
+| You want to | Gen2 fork |
+|---|---|
+| Use cheats | Not needed |
+| Make cheats with a search and pointers | Not needed |
+| Make ASM cheats, or [find the code](../further/watch.md) that changes a value | **Needed**: Breeze's help for this does not work without it |
+
+It is part of the supported setup, and on its own it is not known to cause problems. You do not have to remove it before asking for help.
+
+Install it only from Breeze: **Settings > Install gen2 fork**, then restart the console the same way as before.
 
 ## Real Switch games only
 
