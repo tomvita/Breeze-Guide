@@ -8,7 +8,7 @@ You may use Breeze on any other setup. But if something goes wrong there, try it
 
 | Part | Supported | Not supported |
 |---|---|---|
-| Starting the console | **Fusee**: inject `fusee.bin` directly | Any other way, such as starting through hekate |
+| Starting the console | **Fusee**, started directly: inject `fusee.bin`, or let a modchip start it | Any other way, such as starting through hekate |
 | Custom firmware | The **official Atmosphère**, newest release, unchanged | Other firmware, ready-made packs, changed copies of Atmosphère |
 | Sysmodules | Only those inside Atmosphère. To make cheats, also Breeze's [**gen2 fork**](#the-gen2-fork) | Everything else, including overlays, FTP servers, HOME menu replacements and themes |
 | Patches and mods | None | Extra patches, game mods, translations |
@@ -54,7 +54,9 @@ The safest way is a **second SD card**. Your usual card stays as it is.
 2. From the newest entry on the [official Atmosphère releases page](https://github.com/Atmosphere-NX/Atmosphere/releases), download **both** files: the `atmosphere-….zip` and `fusee.bin`.
 3. Unzip the Atmosphère zip to the root of the card.
 4. Unzip `Breeze.zip` to the root of the card: [Install Breeze](../install/breeze.md). Copy nothing else.
-5. Put the card in the console, start the console in recovery mode (RCM), and inject `fusee.bin` from your PC or phone with the program you normally use.
+5. Start the console with fusee:
+    - **Without a modchip** (early consoles only): put the card in, start the console in recovery mode (RCM), and inject `fusee.bin` from your PC or phone with the program you normally use.
+    - **With a modchip:** most modchips start the file `payload.bin` in the root of the SD card. Copy `fusee.bin` there and name the copy `payload.bin`. Then put the card in and turn the console on. If your modchip works differently, follow its own instructions, but have it start `fusee.bin` itself.
 
 **You should now see** the Atmosphère logo, then the normal HOME screen.
 
@@ -62,9 +64,9 @@ The safest way is a **second SD card**. Your usual card stays as it is.
     1. Copy the whole card to your PC first.
     2. In `/atmosphere/`, rename `contents` to `contents_off`, and do the same with `exefs_patches` and `kip_patches` if they are there. This turns off sysmodules, mods and patches. It also hides cheats kept in Atmosphère's folder; those in Breeze's own folder stay.
     3. Unzip the official Atmosphère and Breeze over the card.
-    4. Inject `fusee.bin` as in step 5 above. An emuMMC on this card keeps working.
+    4. Start fusee as in step 5 above. With a modchip, this replaces the `payload.bin` you have now, so keep a copy of the old one. An emuMMC on this card keeps working.
 
-    To go back, delete the new folders and give the old ones their names back. If your card came from a ready-made pack, use a second card instead: a pack can change other files too.
+    To go back, delete the new folders and give the old ones, and your old `payload.bin`, their names back. If your card came from a ready-made pack, use a second card instead: a pack can change other files too.
 
 ## Check it
 
