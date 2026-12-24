@@ -44,7 +44,7 @@ Good first targets are whole numbers you can see and change at will: gold, ammo,
 
 Leave these for later:
 
-- **A bar without a number.** You have to search for "went up" and "went down".
+- **A bar without a number.** You have to search for "went up" and "went down": [When the game shows no number](unknown.md).
 - **Position, speed, jump height.** Numbers with decimals that are not shown.
 - **Anything online.** The real value is on a server, where a cheat cannot reach it. It is also [not fair play](../start/safety.md).
 

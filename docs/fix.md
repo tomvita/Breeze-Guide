@@ -45,6 +45,7 @@ If a cheat in Atmosphère's folder crashes the game every time, remove it: Breez
 | **Gen2 Action** is missing | **Settings > Install gen2 fork**, then restart the console |
 | Breeze closes when I press B too often | It no longer does. Update Breeze. |
 | Searching finds nothing changed | Go back to the game between searches |
+| I do not know the number, or `++` and **Same** do not start | [When the game shows no number](make/unknown.md) |
 
 ## Breezehand
 

@@ -84,6 +84,7 @@ nav:
       - How a cheat works: make/index.md
       - "Your first cheat: Breeze": make/first-breeze.md
       - "Your first cheat: Studio": make/first-studio.md
+      - When there is no number: make/unknown.md
       - Make it last: make/pointers.md
       - Edit, save and share: make/share.md
   - Go further:
