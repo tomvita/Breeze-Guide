@@ -1,0 +1,100 @@
+site_name: Breeze Guide
+site_description: From installing Breeze to making your own cheats, on a Switch, an emulator or a PC game.
+site_url: https://tomvita.github.io/Breeze-Guide/
+copyright: Use cheats in single-player only, and back up your saves first.
+docs_dir: docs
+use_directory_urls: false   # the same page addresses online and in the offline copy
+
+theme:
+  name: material
+  language: en
+  font: false               # no fonts fetched from the internet
+  icon:
+    logo: material/weather-windy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-night, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle: {icon: material/weather-sunny, name: Switch to light mode}
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - content.tabs.link      # pick "Breeze" once, every page follows
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+plugins:
+  - search
+  - offline:
+      enabled: !ENV [OFFLINE, false]
+
+markdown_extensions:
+  - admonition
+  - def_list
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.tasklist: {custom_checkbox: true}
+
+extra_css: [css/guide.css]
+extra_javascript: [js/guide.js]
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Start:
+      - index.md
+      - The tools: start/tools.md
+      - Words you will meet: start/words.md
+      - Before you cheat: start/safety.md
+  - Install:
+      - Breeze (Switch): install/breeze.md
+      - Breezehand (Switch overlay): install/breezehand.md
+      - emuhost (emulator): install/emuhost.md
+      - pchost (PC games): install/pchost.md
+      - Breeze Studio (PC): install/studio.md
+  - Use cheats:
+      - On a Switch: use/switch.md
+      - With Breezehand: use/breezehand.md
+      - On an emulator: use/emulator.md
+      - On a PC game: use/pc.md
+      - Buttons for cheats: use/buttons.md
+      - After a game update: use/updates.md
+  - Make cheats:
+      - How a cheat works: make/index.md
+      - "Your first cheat: Breeze": make/first-breeze.md
+      - "Your first cheat: Studio": make/first-studio.md
+      - Make it last: make/pointers.md
+      - Edit, save and share: make/share.md
+  - Go further:
+      - Find values by name: further/engines.md
+      - Unity: further/unity.md
+      - Unreal: further/unreal.md
+      - GameMaker: further/gamemaker.md
+      - Find the code: further/watch.md
+      - ASM cheats: further/asm.md
+      - Reading cheat code: further/cheat-code.md
+  - Fix a problem: fix.md
+  - Reference: reference.md
+
+extra:
+  polyfills:
+    - js/iframe-worker.js   # ours; without this line the offline copy loads one from the internet
