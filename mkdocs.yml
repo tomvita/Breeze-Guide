@@ -66,6 +66,7 @@ nav:
       - The tools: start/tools.md
       - Words you will meet: start/words.md
       - Before you cheat: start/safety.md
+      - The supported Switch setup: start/supported.md
   - Install:
       - Breeze (Switch): install/breeze.md
       - Breezehand (Switch overlay): install/breezehand.md

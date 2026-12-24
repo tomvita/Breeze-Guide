@@ -2,6 +2,9 @@
 
 **You need:** a Switch that already runs Atmosphère, and a way to copy files to its SD card.
 
+!!! note "One setup is supported"
+    Breeze may run on many setups, but help is only given for [the supported one](../start/supported.md): official Atmosphère started with fusee, no extra sysmodules, and real Switch games.
+
 ## Install
 
 1. Download `Breeze.zip` from the newest entry on the [Breeze releases page](https://github.com/tomvita/Breeze-Beta/releases).

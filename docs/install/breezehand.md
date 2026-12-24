@@ -7,6 +7,9 @@ Breezehand is an overlay for the Switch: a menu over the running game, for switc
 - [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader), which loads overlays
 - [Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay), the menu you pick overlays from
 
+!!! note
+    These are extras on top of [the supported Switch setup](../start/supported.md#if-the-problem-is-in-breezehand). If something goes wrong, first check that Breeze works without them.
+
 ## Install
 
 1. Install nx-ovlloader and Ultrahand if you do not have them, following their own pages.

@@ -77,8 +77,11 @@ If a cheat in Atmosphère's folder crashes the game every time, remove it: Breez
 
 ## Ask for help
 
+**On a Switch, first try it on [the supported setup](start/supported.md)**: official Atmosphère started with fusee, no sysmodules except Breeze's gen2 fork, and a real Switch game. Other setups, and recompiled games, cannot be supported.
+
 Ask on [Discord](https://discord.gg/bEFfp7MZUD). Say:
 
 - which tool and which version,
 - the game, its version and its Build ID,
-- what you did, what you expected and what happened.
+- what you did, what you expected and what happened,
+- on a Switch, that you tried the supported setup, with the file from Breeze > **Diagnostics** (**ZR + R**) > **Write to file** (**+**).

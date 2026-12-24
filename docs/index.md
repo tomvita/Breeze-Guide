@@ -23,19 +23,21 @@ This guide takes you from installing it to making cheats. Answer two questions a
 **Use cheats on a Switch**
 
 1. [Before you cheat](start/safety.md): two minutes that can save your save file
-2. [Install Breeze](install/breeze.md)
-3. [Use cheats on a Switch](use/switch.md)
-4. Optional: [Breezehand](install/breezehand.md), to switch cheats without leaving the game
+2. [The supported Switch setup](start/supported.md): the one you can get help with
+3. [Install Breeze](install/breeze.md)
+4. [Use cheats on a Switch](use/switch.md)
+5. Optional: [Breezehand](install/breezehand.md), to switch cheats without leaving the game
 </div>
 
 <div class="path" data-where="switch" data-what="make" markdown>
 **Make cheats on a Switch**
 
-1. [Install Breeze](install/breeze.md) and [turn a cheat on](use/switch.md) first, if you never have
-2. [How a cheat works](make/index.md)
-3. [Your first cheat with Breeze](make/first-breeze.md)
-4. [Make it last](make/pointers.md)
-5. Optional: [Breeze Studio](install/studio.md), to work from a PC beside the Switch
+1. [The supported Switch setup](start/supported.md): the one you can get help with
+2. [Install Breeze](install/breeze.md) and [turn a cheat on](use/switch.md) first, if you never have
+3. [How a cheat works](make/index.md)
+4. [Your first cheat with Breeze](make/first-breeze.md)
+5. [Make it last](make/pointers.md)
+6. Optional: [Breeze Studio](install/studio.md), to work from a PC beside the Switch
 </div>
 
 <div class="path" data-where="emulator" data-what="use" markdown>
