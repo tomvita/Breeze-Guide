@@ -31,7 +31,7 @@ Health and jump height usually belong to the player's object. That object is mad
     1. Find the value with a [search](../make/first-breeze.md) and open it in **Memory Explorer** (right stick in).
     2. Press **ZL + ZR + Y** (**Class field**). Breeze opens the object the value belongs to.
     3. Press **ZL + Plus** (**Make cheat**), type the value to hold, and name it.
-    4. Two cheats are added. The one named `gmobj_...` is a piece of code that has to be assembled once: select it, **Edit Cheat** (**L**), then **ZL + D-pad up** (**Add ASM**), then **B** to save.
+    4. Two cheats are added. The one named `gmobj_...` is a piece of code that has to be assembled once: select it, **Edit Cheat** (**L**), then **ZL + D-pad up** (**Add ASM**), then **B** to save. Do this again each time you add a cheat for another variable of the same object.
     5. Turn on `gmobj_...` first, then your cheat.
 
     ![Both cheats on](../images/gmwalk_14_cheats_on.jpg)

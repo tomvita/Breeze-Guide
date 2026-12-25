@@ -16,7 +16,7 @@ Breeze on a Switch can move cheats to the new version for you, **if it saw the o
 Closing Breeze or the game too early throws the unfinished copy away. It starts again next time.
 
 !!! note "Unity games need one more thing"
-    If the kit line asks for the function map, open **Unity > IL2CPP map** and press **Build** (**X**). Wait on that screen until it is done. It is built once per version.
+    If the kit line asks for the function map, open **Unity > IL2CPP map** and press **Build / Abort** (**X**) once. Wait on that screen until it is done. It is built once per version.
 
 Now you can update.
 

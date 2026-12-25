@@ -107,10 +107,10 @@ A full memory copy cannot be B. Start from a range.
 
 === "Breeze"
 
-    1. Press **ZL + D-pad left** until the line that describes the search says **Roughly**. The two numbers in it are percentages of the last value: 40 and 60, about half.
+    1. Press **ZL + D-pad left** until the line that describes the search says **Roughly**. The two numbers in it are percentages of the last value. 40 and 60 mean about half. If it shows other numbers, change them as below.
     2. Select your **last** file and press the right stick in (**Continue search**).
 
-    For another range press **Edit A** (right stick to the left) and **Edit B** (right stick to the right).
+    To change the numbers press **Edit A** (right stick to the left) and **Edit B** (right stick to the right).
 
 === "Studio"
 

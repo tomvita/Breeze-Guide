@@ -17,7 +17,7 @@ Searching for a number works in every game. But many games are built with an eng
 
 In Breeze these tools are on the main menu. If you do not see them, load the **Engine tools** layout: **L + ZR**, then **Load layout** (**Y**).
 
-In Studio they are all in the **Objects** tab.
+In Studio they are all in the **Objects** tab. They do not work with a 32-bit PC game.
 
 ## Three words
 

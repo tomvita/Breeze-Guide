@@ -23,13 +23,13 @@ Breezehand is an overlay for the Switch: a menu over the running game, for switc
 2. Hold **ZL + ZR** and press **D-pad down** (the default keys).
 3. Choose **Breezehand**.
 
-**You should now see** Breezehand's menu over the game, with the Cheat Menu in it.
+**You should now see** Breezehand's menu over the game, with the game's cheats in it.
 
 ## Let it download cheats (optional)
 
-1. On the SD card, open `/config/breezehand/`.
-2. Copy `cheat_url_txt.template` and name the copy `cheat_url_txt`.
-3. Edit it to hold the sources you want, one address per line. `{TITLE_ID}` stands for the game's Title ID.
+Breezehand comes with a list of sources, so there is nothing to set up. The first download copies `cheat_url_txt.template` in `/config/breezehand/` to `cheat_url_txt`.
+
+To use other sources, edit `cheat_url_txt`: one address per line, each for the cheat file itself. `{TID}` stands for the game's Title ID and `{BID}` for its Build ID (`{bid}` is the Build ID in small letters).
 
 ## Update it
 
@@ -42,4 +42,4 @@ Unzip the new release over the old one. Replace **all** the overlays in the zip,
 
 [Use cheats with Breezehand](../use/breezehand.md)
 
-<p class="checked">Checked against the documentation of Breezehand 0.10.6.</p>
+<p class="checked">Checked against the source of Breezehand 0.10.6.</p>

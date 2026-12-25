@@ -41,8 +41,8 @@ This guide keeps to what you need to get going. Everything else is in the full d
 
 | Tool | Version |
 |---|---|
-| Breeze | beta129.10 (the finished-search button: beta129.11, Roughly: beta129.12) |
+| Breeze | beta129.12 |
 | Breezehand | 0.10.6 |
-| Breeze Studio | 0.28 (the search steps: 0.30; current: 0.31) |
-| emuhost | 0.7k (current: 0.7m) |
-| pchost | 0.9m (the search steps: 0.9n and 0.9o; 32-bit games: 0.9p) |
+| Breeze Studio | 0.31 |
+| emuhost | 0.7m |
+| pchost | 0.9p |

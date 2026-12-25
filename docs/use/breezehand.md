@@ -5,21 +5,37 @@
 ## Turn a cheat on
 
 1. In the game, hold **ZL + ZR** and press **D-pad down**, then choose **Breezehand**.
-2. Open the **Cheat Menu**.
+2. The game's cheats are listed. If Atmosphère has none loaded, Breezehand loads the file from Breeze's folder.
 3. Press **A** to switch a cheat, or to open a folder.
 4. Close the overlay and keep playing.
 
 ## Get cheats
 
-In the Cheat Menu press **X** for its settings, then **Download from URL**. Press it again to try the next source. This uses the list you set up in [Install Breezehand](../install/breezehand.md#let-it-download-cheats-optional).
+In the list of cheats press **X** (**Cheat Options**), then choose **Download from URL**. It takes the first source that has your game. Do it again to try the next one. You can [change the sources](../install/breezehand.md#let-it-download-cheats-optional).
 
 ## Remember what is on
 
-| Button | What it does |
+Put the cursor on a cheat (not on a folder) and press **X**. Below **Save Cheats** choose one:
+
+| Choice | What it does |
 |---|---|
-| **Save** | Remembers which cheats are on. They are switched on again when you open the menu. |
-| **Save to AMS** | Copies the cheats that are on to Atmosphère, so they load with the game without opening the menu. |
+| **Save to File (Breeze)** | Saves all the cheats, and which ones are on, in Breeze's folder. Next time, press **X** and choose **Load from File** to switch the same ones on. |
+| **Save to AMS** | Saves the same for Atmosphère. The cheats then load when the game starts, with the same ones on, and you need not open the menu. |
+
+## Use a cheat only while you hold a button
+
+Put the cursor on the cheat, press **X**, choose **Set Combo Key** with **A**, and hold the buttons you want for half a second. **Remove Combo Key** undoes it. Save afterwards to keep it.
 
 ## Make it easier to read
 
-In the same settings screen (**X**) you can change the font size and the box height, and show or hide notes. Breezehand remembers this for each game.
+In the list of cheats:
+
+| Press | To |
+|---|---|
+| **ZL + R** | Make the text larger |
+| **ZL + L** | Make it smaller |
+| **Y** | Show or hide the notes |
+
+Breezehand remembers this for each game.
+
+<p class="checked">Checked against the source of Breezehand 0.10.6.</p>

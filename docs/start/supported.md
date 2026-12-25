@@ -88,4 +88,4 @@ To save that file, press **+** (**Write to file**) on the Diagnostics screen. It
 
 Breezehand is an overlay, so it cannot run on the setup above. Get that setup working first, then add only what [Breezehand needs](../install/breezehand.md) and try again. Problems with other overlays belong to the people who make them.
 
-<p class="checked">Checked against the source of Breeze beta129.11 and Atmosphère's documentation. The steps have not been tried on a console yet.</p>
+<p class="checked">Checked against the source of Breeze beta129.12 and Atmosphère's documentation. The steps have not been tried on a console yet.</p>

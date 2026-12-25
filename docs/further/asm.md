@@ -67,7 +67,7 @@ The offsets and registers are an example. Use the ones from your game.
 === "Breeze"
 
     1. In the **ASM Explorer**, press **ZL + Y** (**Add to Cheat**) on the instruction. A new cheat is added.
-    2. Cheat Menu > select it > **Edit Cheat** (**L**) > **ZL + Y** (**Asm Composer**).
+    2. Cheat Menu > select it > **Edit Cheat** (**L**) > **ZL + Y** (**Cheat composer**).
     3. **ZL + X** (**Original**) inserts the game's own line. Add yours, and end with `b code1+4`.
     4. **B** saves and goes back. Press **ZL + D-pad up** (**Add ASM**) to assemble it.
     5. **B** saves the cheat. Turn it on and test it.

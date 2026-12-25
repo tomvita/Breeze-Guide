@@ -13,6 +13,7 @@ For Breeze beta129.12 and Breeze Studio 0.31.
 - New: [The bar is about half full](make/unknown.md#the-bar-is-about-half-full), a search for a bar without a number, and how Studio measures the bar for you.
 - New: [Split](make/first-studio.md#when-there-are-several-to-find-split), to follow several values from one search.
 - Changed: [Your first cheat with Studio](make/first-studio.md) shows the list of steps, with a new picture.
+- Checked: every page against the source of the current versions. Corrected: [Breezehand](use/breezehand.md) (its menu, saving, and download sources), what Breeze asks at the [first start](install/breeze.md), and the button to [build the Unity map](further/unity.md).
 - New: this page, and at the bottom of every page the date and a link to tell us what is wrong or unclear.
 
 ## 24 December 2026

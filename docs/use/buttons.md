@@ -20,6 +20,14 @@ Some cheats should only work when you ask: a high jump, a speed boost. There are
 
     Press the left stick in (**Remove conditional key**) to undo it. **Settings > Combo keys** sets how many buttons a combination has.
 
+=== "Breezehand"
+
+    1. Put the cursor on the cheat and press **X**.
+    2. Choose **Set Combo Key** with **A**, and hold the buttons you want for half a second.
+    3. Turn the cheat on, then press **X** and choose **Save to File (Breeze)** to keep it.
+
+    **Remove Combo Key** undoes it.
+
 === "Breeze Studio"
 
     1. **Cheats** tab, select the cheat.

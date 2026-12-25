@@ -4,6 +4,9 @@ pchost runs cheats in Windows games.
 
 **You need:** 64-bit Windows. The game can be 64-bit or, from pchost 0.9p, 32-bit.
 
+!!! note "32-bit games"
+    Searches, pointer chains, watches and code cheats work. Finding values [by name](../further/engines.md) does not. pchost writes "(32-bit)" behind such a game in its list.
+
 ## Install
 
 1. Download `pchost_<version>.zip` from the [latest Breeze Studio release](https://github.com/tomvita/Breeze-Studio/releases/latest).
@@ -30,4 +33,4 @@ If the game runs as administrator, run pchost as administrator too.
 
 [Use cheats on a PC game](../use/pc.md)
 
-<p class="checked">Checked against the documentation of pchost 0.9m.</p>
+<p class="checked">Checked against the documentation of pchost 0.9p.</p>

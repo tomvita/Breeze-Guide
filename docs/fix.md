@@ -60,6 +60,7 @@ If a cheat in Atmosphère's folder crashes the game every time, remove it: Breez
 | Problem | Fix |
 |---|---|
 | emuhost finds no game | Is **Enable GDB stub** on in the emulator's Debug settings? Start the game first. |
+| The game stays at its logo in the emulator | **Enable GDB stub** is on and emuhost is not running. Start emuhost, or turn the setting off. |
 | pchost cannot attach | If the game runs as administrator, run pchost as administrator |
 | The cheat window does not show over the game | Use borderless or windowed mode, or keys |
 | Cheats seem to work twice as strongly | They are on in two places. Use emuhost, the emulator's own list **or** the cheat VM module. |

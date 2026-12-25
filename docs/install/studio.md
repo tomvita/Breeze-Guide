@@ -67,4 +67,4 @@ Start what Studio talks to first. Then type the address and code at the top and 
 | no answer | Check the address, that the Switch is awake with Breeze open, and that both are on the same network, not a guest network or VPN |
 | wrong code | Type the code the Switch or emulator shows |
 
-<p class="checked">Checked against the documentation of Breeze Studio 0.28. Some pictures show an older version.</p>
+<p class="checked">Checked against the source of Breeze Studio 0.31. Some pictures show an older version.</p>

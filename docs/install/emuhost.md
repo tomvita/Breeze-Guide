@@ -10,6 +10,8 @@ emuhost runs Switch cheats in a Switch emulator on your PC. It works beside an u
 2. Unzip it into a folder of its own.
 3. In the emulator's settings, find **Debug** and turn on **Enable GDB stub**.
 
+From now on a game waits at its logo until emuhost is running. To play without emuhost, turn the setting off again.
+
 ## Start it
 
 1. Start the game in the emulator.
@@ -42,4 +44,4 @@ Use **one** of the two. With both, every cheat runs twice.
 
 [Use cheats on an emulator](../use/emulator.md)
 
-<p class="checked">Checked against the documentation of emuhost 0.7k.</p>
+<p class="checked">Checked against the documentation of emuhost 0.7m.</p>

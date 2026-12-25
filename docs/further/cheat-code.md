@@ -68,6 +68,7 @@ A condition needs an end. Put `20000000` after the last line it covers.
 | `u16` | 0 to 65,535 | `0064` |
 | `u32` | 0 to about 4.29 billion | `00000064` |
 | `s8`, `s16`, `s32` | the same sizes, with negative numbers | as above |
+| `u64`, `s64` | 8 bytes, for very large numbers and for addresses | `00000000 00000064` |
 | `f32`, `flt` | a number with decimals | `42C80000` |
 | `f64`, `dbl` | the same with more precision | `40590000 00000000` |
 

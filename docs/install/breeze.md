@@ -18,7 +18,7 @@ Breeze is opened *after* the game:
 1. Start your game and get past the title screen.
 2. Press ++home++ and open the homebrew menu (usually the **Album** icon).
 3. Choose **Breeze**.
-4. On the first run Breeze asks how you will use it. Choose **Player** to use cheats, or **Beginner maker** to make them. You can change this later.
+4. On the first run Breeze asks how you will use it. Choose **Play with cheats** to use cheats, or **Learn to make cheats** to make them. This only sets which buttons you see; you can change it later.
 
 **You should now see** two panels: a list on the left, and buttons on the right.
 
@@ -40,7 +40,7 @@ Press ++home++ twice to go back to the game.
 You can also tap and drag on the touch screen.
 
 !!! tip "A button from this guide is not on your screen?"
-    The **Player** layout hides most buttons. Press **L + ZR**, choose **Load layout**, and pick another: **Player**, **Beginner maker**, **Advanced maker**, **Engine tools** or **All**. A hidden button's key still works.
+    The **Player** layout hides most buttons. Press **L + ZR**, choose **Load layout**, and pick another: **Beginner maker**, **Advanced maker**, **Engine tools** or **All**. (**Dynamic** also has every button, and shows them by the ZL and ZR you hold.) A hidden button's key still works.
 
 ## Open it faster
 
@@ -58,4 +58,4 @@ If a new version is on the releases page but Breeze does not offer it, turn on *
 
 [Use cheats on a Switch](../use/switch.md)
 
-<p class="checked">Checked against the documentation of Breeze beta129.10.</p>
+<p class="checked">Checked against the source of Breeze beta129.12.</p>

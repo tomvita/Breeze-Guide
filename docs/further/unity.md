@@ -7,7 +7,7 @@ Unity games on the Switch keep the names of their classes and fields. This page 
 === "Breeze"
 
     1. Main menu > **Unity** (**ZL + L**) > **IL2CPP map** (**X**).
-    2. Press **Build** (**X**) and wait until it is complete.
+    2. Press **Build / Abort** (**X**) once and wait until it is complete. A second press stops it.
     3. Press **Y** (**Build field map**) and wait again.
 
     It can take a few minutes, and the screen may stand still for part of it. The Unity menu says **Maps ready** when both are done.
