@@ -62,6 +62,24 @@ In Breeze, **ZL + Minus** (**Perform Clean up**) in Bookmarks removes the ones t
 
 A shorter chain is not a better one. The one that survives is.
 
+## When no chain lasts: an anchor
+
+A chain needs a fixed place in `main` to start from. Some objects have none: every chain you find breaks when the game restarts or the room changes.
+
+An **anchor** makes that starting place. It is a small [code cheat](../further/asm.md#add-your-own-code-a-hook) on code of the game that uses the object. Each time that code runs, the anchor writes the object's address in a fixed, unused place in `main`. Your chain then starts there:
+
+```
+main + 0x3302EA0   the anchor keeps the object's address here
+```
+
+**Keep the anchor on** while you use the cheats that start from it. Without it they do nothing, or follow an old address.
+
+- **GameMaker:** Studio writes it for you, with **Make anchor**. Breeze does it another way: its `gmobj_...` cheat sets the value itself, so it needs no chain. See [a variable of the player](../further/gamemaker.md#a-variable-of-the-player).
+- **Other games:** you write the hook yourself, at an instruction that has the object's address in a register. [Find what touches the value](../further/watch.md) shows you such instructions.
+
+!!! warning "When the object is gone"
+    The address the anchor kept is then an old one, and a cheat that still writes there can crash the game. Studio's **Make anchor** adds a second cheat, `[anchor ... clear]`, that empties the place each time. Leave it on, and last in the list. If you write the hook yourself, you need to do the same.
+
 ## Turn it into a cheat
 
 === "Breeze"

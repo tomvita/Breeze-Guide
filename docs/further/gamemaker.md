@@ -39,7 +39,7 @@ Health and jump height usually belong to the player's object. That object is mad
 === "Studio"
 
     1. **Objects** tab: pick the object, such as `obj_hero`. Or right-click a search candidate > **Field view**.
-    2. Right-click a variable > **Make anchor: this object from main**. This adds two cheats that keep track of the object. Turn both on.
+    2. Right-click a variable > **Make anchor: this object from main**. This adds two cheats that keep track of the object. Turn both on, and leave them on. [What an anchor is](../make/pointers.md#when-no-chain-lasts-an-anchor)
     3. Right-click the variable > **Make cheat...**
 
 An object's cheat holds the value in **every** object of that kind. For the player there is one. For an enemy it is all of them.
