@@ -90,14 +90,36 @@ Hurt, `B--`. Hurt a little more, `B--`. Healed to full, `SAMEB`. In a test progr
 
 === "Studio"
 
-    A target's file changes with every step, so make **two** targets while the bar is full, with the same type, mode and range: one called `full`, which you never step, and one called `hp`. Then step only `hp`: choose the mode `SAMEB` or `B--`, type `full` in the value box and press **Step**.
+    Studio keeps every step, with a picture of the game from when it was made. (Before Studio 0.30 it kept only the last one.)
 
-    Studio shows only the last step of a target, without a picture, so give your targets names that say what the game looked like.
+    1. In the **Steps** list, pick the step where the bar was full. Its picture is below the list.
+    2. Press **Use as B**. The box on the target's row now says, for example, `hp:1`: step 1 of `hp`.
+    3. Choose the mode: `SAMEB` when the bar is full again, `B--` when it is not. Press **Step**.
 
 !!! warning "Only if full is always the same number"
     After a level-up, or with other equipment, full health is a different number, and `SAMEB` throws the right one away. Start again after such a change.
 
 A full memory copy cannot be B. Start from a range.
+
+## The bar is about half full
+
+"Less than before" also keeps a value that went from 100 to 1. If you can see how full the bar is, say so. This needs Breeze beta129.12 and Studio 0.30, or newer.
+
+=== "Breeze"
+
+    1. Press **ZL + D-pad left** until the line that describes the search says **Roughly**. The two numbers in it are percentages of the last value: 40 and 60, about half.
+    2. Select your **last** file and press the right stick in (**Continue search**).
+
+=== "Studio"
+
+    Choose the mode **Roughly** on the target's row, type `50`, and press **Step**. `50` takes everything from 40 to 60. For a narrower range type `45-55`.
+
+    Studio can also measure the bar for you:
+
+    1. Press **Compare with now, measure a bar...** under the step's picture.
+    2. Drag a box over the whole bar, its empty part too.
+    3. Look at the big bars below. The yellow line must be where the filled part ends. If it is not, drag it there.
+    4. Press **Use in Roughly**, close the window, and press **Step** before the bar moves.
 
 ## 3. Test before you believe it
 
@@ -128,4 +150,4 @@ Use it only when every range failed. If you do, make the first comparison `--` o
 !!! question "`++` or `Same` does not start?"
     They compare with an earlier search, so they cannot be the first one. Start with a range, then continue from its file.
 
-<p class="checked">The searches were tried on a test program with pchost 0.9n; the buttons were checked against the source of Breeze beta129.11 and Studio 0.29. The times are from one game, Warhammer Survivors.</p>
+<p class="checked">The searches were tried on a test program with pchost 0.9n; the buttons were checked against the source of Breeze beta129.12 and Studio 0.30. **Roughly** was tried through Studio's connection, not yet in Breeze's own Search screen. The times are from one game, Warhammer Survivors.</p>
