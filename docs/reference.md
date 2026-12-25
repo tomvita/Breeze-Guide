@@ -44,5 +44,5 @@ This guide keeps to what you need to get going. Everything else is in the full d
 | Breeze | beta129.10 (the finished-search button: beta129.11, Roughly: beta129.12) |
 | Breezehand | 0.10.6 |
 | Breeze Studio | 0.28 (the search steps: 0.30) |
-| emuhost | 0.7k (current: 0.7l) |
-| pchost | 0.9m (current: 0.9n) |
+| emuhost | 0.7k (current: 0.7m) |
+| pchost | 0.9m (the search steps: 0.9n and 0.9o; current: 0.9o) |

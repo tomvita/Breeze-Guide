@@ -36,6 +36,8 @@ Put it online (it goes to the `gh-pages` branch, which GitHub shows at the addre
 .venv/Scripts/python -m ghp_import -n -p -m "Publish the site" site
 ```
 
+When a page changes in a way readers should know, add a line to `docs/whats-new.md`; at a release, also change the version line on `docs/index.md`. The "Last updated" date comes from git by itself.
+
 `test_version` in `mkdocs.yml` turns the test banner on or off, together with the line that asks search engines not to list the site.
 
 ## Keep it right

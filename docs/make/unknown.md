@@ -110,6 +110,8 @@ A full memory copy cannot be B. Start from a range.
     1. Press **ZL + D-pad left** until the line that describes the search says **Roughly**. The two numbers in it are percentages of the last value: 40 and 60, about half.
     2. Select your **last** file and press the right stick in (**Continue search**).
 
+    For another range press **Edit A** (right stick to the left) and **Edit B** (right stick to the right).
+
 === "Studio"
 
     Choose the mode **Roughly** on the target's row, type `50`, and press **Step**. `50` takes everything from 40 to 60. For a narrower range type `45-55`.
@@ -120,6 +122,30 @@ A full memory copy cannot be B. Start from a range.
     2. Drag a box over the whole bar, its empty part too.
     3. Look at the big bars below. The yellow line must be where the filled part ends. If it is not, drag it there.
     4. Press **Use in Roughly**, close the window, and press **Step** before the bar moves.
+
+    ![The Compare window: a step on the left, the game now on the right, and both bars measured below](../images/studio_compare_bar.jpg)
+
+### Just read the bar: RoughlyB
+
+Roughly compares with the **last** search. After two hits you have to work out "half of what was left". **RoughlyB** compares with a search you choose. Choose the one you made at a **full** bar, and the percentage is simply what the bar shows: a third left is 33, however often you were hit.
+
+=== "Breeze"
+
+    1. Select the file from the full bar and press **ZL + X** (**Select B**).
+    2. Press **ZL + D-pad left** until it says **RoughlyB**. Set **A** and **B** around what you see: 28 and 38 for a third.
+    3. Select your **last** file and press the right stick in (**Continue search**).
+
+=== "Studio"
+
+    1. Pick the step from the full bar and press **Use as B**.
+    2. Choose the mode **RoughlyB** and type the percentage in the second box: `33`, or `28-38`.
+    3. Press **Step**.
+
+!!! note "One type at a time"
+    Roughly reads one type of number. After `==*A` or `==**A`, use [Split by type](first-studio.md#when-there-are-several-to-find-split) in Studio first.
+
+!!! note "Experience bars"
+    An experience bar starts again at every level. Compare only within one level.
 
 ## 3. Test before you believe it
 

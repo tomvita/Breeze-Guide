@@ -1,0 +1,21 @@
+# What's new in this guide
+
+The newest changes come first. Every page also shows at the bottom when it was last changed.
+
+To see what changed in the tools themselves, read the change lists of [Breeze](https://github.com/tomvita/Breeze-Beta/blob/master/CHANGELOG.md) and [Breeze Studio](https://github.com/tomvita/Breeze-Studio/blob/main/CHANGELOG.md).
+
+## 25 December 2026
+
+For Breeze beta129.12 and Breeze Studio 0.30.
+
+- New: [The bar is about half full](make/unknown.md#the-bar-is-about-half-full), a search for a bar without a number, and how Studio measures the bar for you.
+- New: [Split](make/first-studio.md#when-there-are-several-to-find-split), to follow several values from one search.
+- Changed: [Your first cheat with Studio](make/first-studio.md) shows the list of steps, with a new picture.
+- New: this page, and the date at the bottom of every page.
+
+## 24 December 2026
+
+- The first version of this guide.
+- New: [The supported Switch setup](start/supported.md).
+- New: [When the game shows no number](make/unknown.md).
+- New: [How to report a problem](report.md).

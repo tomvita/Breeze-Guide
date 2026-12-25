@@ -5,6 +5,8 @@ hide: [navigation, toc]
 
 Breeze lets you use cheats in single-player games, and make your own. It started on the Nintendo Switch and now also works with Switch emulators and Windows PC games.
 
+<p class="covers" markdown>Written for **Breeze beta129.12** and **Breeze Studio 0.30**. [What's new in this guide](whats-new.md)</p>
+
 This guide takes you from installing it to making cheats. Answer two questions and start with the pages for you.
 
 <div class="chooser" hidden>

@@ -54,6 +54,8 @@ markdown_extensions:
 extra_css: [css/guide.css]
 extra_javascript: [js/guide.js]
 
+hooks: [tools/page_dates.py]     # "Last updated" at the bottom of every page
+
 validation:
   omitted_files: warn
   absolute_links: warn
@@ -98,7 +100,9 @@ nav:
   - Get help:
       - Fix a problem: fix.md
       - Report a problem: report.md
-  - Reference: reference.md
+  - Reference:
+      - reference.md
+      - What's new in this guide: whats-new.md
 
 extra:
   test_version: true        # false: no test banner, and search engines may list the site
