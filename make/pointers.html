@@ -1279,6 +1279,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-no-chain-lasts-an-anchor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When no chain lasts: an anchor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#turn-it-into-a-cheat" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1894,6 +1905,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-no-chain-lasts-an-anchor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When no chain lasts: an anchor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#turn-it-into-a-cheat" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2003,6 +2025,20 @@ player + 0x2D4     is the value
 </ol>
 <p>In Breeze, <strong>ZL + Minus</strong> (<strong>Perform Clean up</strong>) in Bookmarks removes the ones that lead nowhere. In Studio, use <strong>Keep only chains to here</strong>.</p>
 <p>A shorter chain is not a better one. The one that survives is.</p>
+<h2 id="when-no-chain-lasts-an-anchor">When no chain lasts: an anchor<a class="headerlink" href="#when-no-chain-lasts-an-anchor" title="Permanent link">&para;</a></h2>
+<p>A chain needs a fixed place in <code>main</code> to start from. Some objects have none: every chain you find breaks when the game restarts or the room changes.</p>
+<p>An <strong>anchor</strong> makes that starting place. It is a small <a href="../further/asm.html#add-your-own-code-a-hook">code cheat</a> on code of the game that uses the object. Each time that code runs, the anchor writes the object's address in a fixed, unused place in <code>main</code>. Your chain then starts there:</p>
+<div class="highlight"><pre><span></span><code>main + 0x3302EA0   the anchor keeps the object's address here
+</code></pre></div>
+<p><strong>Keep the anchor on</strong> while you use the cheats that start from it. Without it they do nothing, or follow an old address.</p>
+<ul>
+<li><strong>GameMaker:</strong> Studio writes it for you, with <strong>Make anchor</strong>. Breeze does it another way: its <code>gmobj_...</code> cheat sets the value itself, so it needs no chain. See <a href="../further/gamemaker.html#a-variable-of-the-player">a variable of the player</a>.</li>
+<li><strong>Other games:</strong> you write the hook yourself, at an instruction that has the object's address in a register. <a href="../further/watch.html">Find what touches the value</a> shows you such instructions.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">When the object is gone</p>
+<p>The address the anchor kept is then an old one, and a cheat that still writes there can crash the game. Studio's <strong>Make anchor</strong> adds a second cheat, <code>[anchor ... clear]</code>, that empties the place each time. Leave it on, and last in the list. If you write the hook yourself, you need to do the same.</p>
+</div>
 <h2 id="turn-it-into-a-cheat">Turn it into a cheat<a class="headerlink" href="#turn-it-into-a-cheat" title="Permanent link">&para;</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Breeze</label><label for="__tabbed_2_2">Studio</label></div>
 <div class="tabbed-content">
@@ -2051,7 +2087,7 @@ player + 0x2D4     is the value
 <p>When the chain goes through a list, such as all enemies, Breeze's <strong>Make cheat</strong> screen can write to every entry. Put the cursor on the entry of the list before you open it. It then shows every place it would write, so you can check first.</p>
 <p><img alt="A cheat that goes through a list of enemies" src="../images/makecheat_11_loop_elements_above.jpg" /></p>
 <p>More: <a href="https://github.com/tomvita/Breeze-Beta/blob/master/docs/make%20cheat.md">Make cheat</a> and the <a href="https://github.com/tomvita/Breeze-Beta/blob/master/docs/pointer_search_guide.md">pointer search guide</a>.</p>
-<p class="updated">Last updated 24 December 2026 &middot; <a href="../whats-new.html">What's new in this guide</a> &middot; Something wrong or unclear on this page? <a href="https://github.com/tomvita/Breeze-Guide/issues/new/choose">Tell us</a></p>
+<p class="updated">Last updated 25 December 2026 &middot; <a href="../whats-new.html">What's new in this guide</a> &middot; Something wrong or unclear on this page? <a href="https://github.com/tomvita/Breeze-Guide/issues/new/choose">Tell us</a></p>
 
 
 
