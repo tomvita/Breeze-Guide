@@ -347,17 +347,18 @@
   
   
   
-    <li class="md-tabs__item">
-      <a href="../reference.html" class="md-tabs__link">
-        
-  
-  
     
+    
+      <li class="md-tabs__item">
+        <a href="../reference.html" class="md-tabs__link">
+          
+  
   
   Reference
 
-      </a>
-    </li>
+        </a>
+      </li>
+    
   
 
       
@@ -1257,6 +1258,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-there-are-several-to-find-split" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When there are several to find: Split
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#read-what-your-cheat-does" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1739,6 +1751,56 @@
   
   
   
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
       <a href="../reference.html" class="md-nav__link">
         
@@ -1756,6 +1818,42 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../whats-new.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What's new in this guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -1853,6 +1951,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#when-there-are-several-to-find-split" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When there are several to find: Split
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#read-what-your-cheat-does" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1889,15 +1998,16 @@
 <li>Under <strong>New target</strong>, type a <strong>Name</strong> (gold), choose the <strong>Mode</strong> <code>==*A</code> and put <code>100</code> in <strong>A</strong>.</li>
 <li>Press <strong>New</strong>. Your target appears under <strong>Targets</strong> with the number of candidates.</li>
 </ol>
-<p><img alt="The Search tab" src="../images/studio_02_search.jpg" /></p>
 <p><code>==*A</code> looks for 100 as a whole number and as one with decimals, so you need not know the type. For health or a timer choose <code>==**A</code>, which allows for rounding.</p>
 <p>If nothing is left later on, start again with <code>==A</code> and <strong>Type</strong> <code>u16</code>, then <code>u8</code>: <a href="index.html#any-type">these two are not included</a>.</p>
 <h2 id="2-change-it-and-search-again">2. Change it and search again<a class="headerlink" href="#2-change-it-and-search-again" title="Permanent link">&para;</a></h2>
 <ol>
 <li>In the game, spend or earn some gold. Now it is 80.</li>
 <li>In the target's row, type <code>80</code> in the empty box and press <strong>Enter</strong>.</li>
-<li>Repeat until fewer than 10 candidates are left. <strong>Show</strong> lists them. <strong>Undo</strong> takes back the last step.</li>
+<li>Repeat until fewer than 10 candidates are left. <strong>Show</strong> lists them. <strong>Undo</strong> goes back one step at a time.</li>
 </ol>
+<p><img alt="The Search tab after three searches: 100, 80 and 95 gold" src="../images/studio_02_search.jpg" /></p>
+<p>The <strong>Steps</strong> list on the left keeps every search you made, with a picture of the game at that moment. Click a step to see what was left then. (Before Studio 0.30, only the last step was kept.)</p>
 <div class="admonition note">
 <p class="admonition-title">Studio 0.28 and older</p>
 <p>Choose <code>==*A</code> in the row's first box each time, type <code>80</code> in the next and press <strong>Step</strong>. Without a mode, <strong>Step</strong> does nothing. There is no <strong>type</strong> column: these versions show every candidate as <code>u32</code>. A huge number such as <code>1120403456</code> where you expect 100 is an <code>f32</code>. Choose <code>f32</code> in <strong>show as</strong> before you press <strong>Set</strong>.</p>
@@ -1949,9 +2059,24 @@
 <li>Press <strong>Save to SD</strong> below the list. Until you do, the cheat is lost when the game closes.</li>
 </ol>
 <p><strong>You should now see</strong> the number stay at your value, also after a restart.</p>
+<h2 id="when-there-are-several-to-find-split">When there are several to find: Split<a class="headerlink" href="#when-there-are-several-to-find-split" title="Permanent link">&para;</a></h2>
+<p>Sometimes one search holds more than one thing you want. All your heroes had 100 health; now one has 50 and another 45. <strong>Split</strong> makes a target for each, so you search once instead of twice.</p>
+<ol>
+<li>Pick the last step in the <strong>Steps</strong> list and press <strong>Split...</strong></li>
+<li>Choose the mode <code>==*A</code> (<code>==A</code> if you know the type) and type <code>50</code> in <strong>A</strong>. Studio fills in a name, such as <code>hp_50</code>. Press <strong>Split off</strong>.</li>
+<li>The window stays open. Type <code>45</code> and press <strong>Split off</strong> again.</li>
+</ol>
+<p>You now have two new targets, and the step you split is still there. If a guess was wrong, delete that target (<strong>✕</strong>) and split again.</p>
+<p><strong>Split by type</strong> does the same with the kinds of number <code>==*A</code> finds: one target each for <code>u32</code>, <code>f32</code> and <code>f64</code>. You need it before <a href="unknown.html#the-bar-is-about-half-full">Roughly</a>, which reads one type only.</p>
+<div class="admonition tip">
+<p class="admonition-title">In Breeze</p>
+<p>There is no Split button, because you do not need one: every search makes a new file. Select the same file twice and continue it with 50, then with 45.</p>
+</div>
 <h2 id="read-what-your-cheat-does">Read what your cheat does<a class="headerlink" href="#read-what-your-cheat-does" title="Permanent link">&para;</a></h2>
 <p>Select it in the <strong>Cheats</strong> tab. Under the code, <strong>What it does</strong> says each line in words, with the address it reaches right now. It is the quickest way to see why a cheat does nothing.</p>
-<p class="checked">Tried out with Breeze Studio 0.28 and a Switch game in an emulator, except step 5 (restarting the game). The search steps were tried with 0.29. Some pictures show an older version.</p>
+<p class="checked">Tried out with Breeze Studio 0.28 and a Switch game in an emulator, except step 5 (restarting the game). The search steps and Split were tried with 0.30. The picture of the Search tab shows example numbers.</p>
+<p class="updated">Last updated 25 December 2026 &middot; <a href="../whats-new.html">What's new in this guide</a></p>
+
 
 
 

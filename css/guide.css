@@ -10,3 +10,7 @@
 .path { border-left: .2rem solid var(--md-primary-fg-color); padding: .1rem 0 .1rem 1rem; margin: 1rem 0; }
 .md-typeset img { border-radius: .3rem; }
 .md-typeset .checked { color: var(--md-default-fg-color--light); font-size: .7rem; }
+
+/* the home page's version line, and the date at the bottom of every page */
+.covers, .updated { color: var(--md-default-fg-color--light); font-size: .72rem; }
+.updated { margin-top: 2.5rem; padding-top: .6rem; border-top: .05rem solid var(--md-default-fg-color--lightest); }
