@@ -1263,6 +1263,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-bar-is-about-half-full" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The bar is about half full
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#3-test-before-you-believe-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1820,6 +1831,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-bar-is-about-half-full" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The bar is about half full
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#3-test-before-you-believe-it" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1999,8 +2021,12 @@
 </div>
 </div>
 <div class="tabbed-block">
-<p>A target's file changes with every step, so make <strong>two</strong> targets while the bar is full, with the same type, mode and range: one called <code>full</code>, which you never step, and one called <code>hp</code>. Then step only <code>hp</code>: choose the mode <code>SAMEB</code> or <code>B--</code>, type <code>full</code> in the value box and press <strong>Step</strong>.</p>
-<p>Studio shows only the last step of a target, without a picture, so give your targets names that say what the game looked like.</p>
+<p>Studio keeps every step, with a picture of the game from when it was made. (Before Studio 0.30 it kept only the last one.)</p>
+<ol>
+<li>In the <strong>Steps</strong> list, pick the step where the bar was full. Its picture is below the list.</li>
+<li>Press <strong>Use as B</strong>. The box on the target's row now says, for example, <code>hp:1</code>: step 1 of <code>hp</code>.</li>
+<li>Choose the mode: <code>SAMEB</code> when the bar is full again, <code>B--</code> when it is not. Press <strong>Step</strong>.</li>
+</ol>
 </div>
 </div>
 </div>
@@ -2009,6 +2035,28 @@
 <p>After a level-up, or with other equipment, full health is a different number, and <code>SAMEB</code> throws the right one away. Start again after such a change.</p>
 </div>
 <p>A full memory copy cannot be B. Start from a range.</p>
+<h2 id="the-bar-is-about-half-full">The bar is about half full<a class="headerlink" href="#the-bar-is-about-half-full" title="Permanent link">&para;</a></h2>
+<p>"Less than before" also keeps a value that went from 100 to 1. If you can see how full the bar is, say so. This needs Breeze beta129.12 and Studio 0.30, or newer.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><input id="__tabbed_4_2" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">Breeze</label><label for="__tabbed_4_2">Studio</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Press <strong>ZL + D-pad left</strong> until the line that describes the search says <strong>Roughly</strong>. The two numbers in it are percentages of the last value: 40 and 60, about half.</li>
+<li>Select your <strong>last</strong> file and press the right stick in (<strong>Continue search</strong>).</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>Choose the mode <strong>Roughly</strong> on the target's row, type <code>50</code>, and press <strong>Step</strong>. <code>50</code> takes everything from 40 to 60. For a narrower range type <code>45-55</code>.</p>
+<p>Studio can also measure the bar for you:</p>
+<ol>
+<li>Press <strong>Compare with now, measure a bar...</strong> under the step's picture.</li>
+<li>Drag a box over the whole bar, its empty part too.</li>
+<li>Look at the big bars below. The yellow line must be where the filled part ends. If it is not, drag it there.</li>
+<li>Press <strong>Use in Roughly</strong>, close the window, and press <strong>Step</strong> before the bar moves.</li>
+</ol>
+</div>
+</div>
+</div>
 <h2 id="3-test-before-you-believe-it">3. Test before you believe it<a class="headerlink" href="#3-test-before-you-believe-it" title="Permanent link">&para;</a></h2>
 <p>Without a number, wrong values survive by luck. Go on until you have fewer than 20 or so, then change them one at a time, as in <a href="first-breeze.html#3-find-the-right-one">your first cheat</a>. The right one moves the bar <strong>and</strong> does what it should: you really have that much health.</p>
 <p>If nothing is left, your first guess was wrong. Take the next row of the table.</p>
@@ -2047,7 +2095,7 @@
 <p class="admonition-title"><code>++</code> or <code>Same</code> does not start?</p>
 <p>They compare with an earlier search, so they cannot be the first one. Start with a range, then continue from its file.</p>
 </div>
-<p class="checked">The searches were tried on a test program with pchost 0.9n; the buttons were checked against the source of Breeze beta129.11 and Studio 0.29. The times are from one game, Warhammer Survivors.</p>
+<p class="checked">The searches were tried on a test program with pchost 0.9n; the buttons were checked against the source of Breeze beta129.12 and Studio 0.30. **Roughly** was tried through Studio's connection, not yet in Breeze's own Search screen. The times are from one game, Warhammer Survivors.</p>
 
 
 
