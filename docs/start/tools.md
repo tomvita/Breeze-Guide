@@ -7,7 +7,7 @@ There are five programs. Most people need one or two of them.
 | **Breeze** | Switch | The main app. Finds, switches and saves cheats, and has every tool for making them. |
 | **Breezehand** | Switch | An overlay: a small menu drawn over the running game. Switches cheats without leaving the game. |
 | **emuhost** | PC | Runs Switch cheats in a Switch emulator of the yuzu family. |
-| **pchost** | Windows PC | Runs cheats in 64-bit Windows games. |
+| **pchost** | Windows PC | Runs cheats in Windows games. |
 | **Breeze Studio** | PC | A large window for managing and making cheats. Connects to any of the others except Breezehand. |
 
 ## Which ones do I need?

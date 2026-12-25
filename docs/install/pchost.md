@@ -2,7 +2,7 @@
 
 pchost runs cheats in Windows games.
 
-**You need:** 64-bit Windows and a 64-bit game.
+**You need:** 64-bit Windows. The game can be 64-bit or, from pchost 0.9p, 32-bit.
 
 ## Install
 

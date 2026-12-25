@@ -13,4 +13,4 @@
 
 - **Switch:** a console that already runs Atmosphère and can open the homebrew menu. Only [one setup is supported](supported.md).
 - **Emulator:** an emulator that already runs your game.
-- **PC game:** a 64-bit Windows game. Leave games with anti-cheat alone.
+- **PC game:** a Windows game, on 64-bit Windows. Leave games with anti-cheat alone.
