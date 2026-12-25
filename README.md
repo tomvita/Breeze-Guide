@@ -1,6 +1,6 @@
 # Breeze Guide
 
-The tutorial for Breeze, Breezehand, emuhost, pchost and Breeze Studio: installing them, using cheats and making them. **Read it here: https://tomvita.github.io/Breeze-Guide/** (test version, nothing to install).
+The tutorial for Breeze, Breezehand, emuhost, pchost and Breeze Studio: installing them, using cheats and making them. **Read it here: https://tomvita.github.io/Breeze-Guide/** (nothing to install).
 
 It is a website made from the Markdown files in `docs/`, and it is also packed as a zip that works without internet.
 
@@ -38,7 +38,7 @@ Put it online (it goes to the `gh-pages` branch, which GitHub shows at the addre
 
 When a page changes in a way readers should know, add a line to `docs/whats-new.md`; at a release, also change the version line on `docs/index.md`. The "Last updated" date comes from git by itself.
 
-`test_version` in `mkdocs.yml` turns the test banner on or off, together with the line that asks search engines not to list the site.
+`search_engines` in `mkdocs.yml` says whether search engines may list the site.
 
 ## Keep it right
 

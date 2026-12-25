@@ -1,13 +1,6 @@
 {% extends "base.html" %}
 
-{# test_version in mkdocs.yml: the banner, and "do not list this site" for search engines #}
+{# search_engines in mkdocs.yml: false asks them not to list this site #}
 {% block extrahead %}
-  {% if config.extra.test_version %}<meta name="robots" content="noindex, nofollow">{% endif %}
-{% endblock %}
-
-{% block announce %}
-  {% if config.extra.test_version %}
-    <strong>Test version.</strong> Some steps have not been tried on every device yet.
-    Something wrong? <a href="https://github.com/tomvita/Breeze-Guide/issues/new/choose">Tell us</a>.
-  {% endif %}
+  {% if not config.extra.search_engines %}<meta name="robots" content="noindex, nofollow">{% endif %}
 {% endblock %}
