@@ -105,6 +105,6 @@ nav:
       - What's new in this guide: whats-new.md
 
 extra:
-  search_engines: false     # true: search engines may list the site
+  search_engines: true      # false: asks search engines not to list the site
   polyfills:
     - js/iframe-worker.js   # ours; without this line the offline copy loads one from the internet
