@@ -2,21 +2,25 @@
 
 A game update gives the game a new Build ID, and moves things around inside it. Your old cheats stop loading, and forcing them can crash the game.
 
-Breeze on a Switch can move cheats to the new version for you, **if it saw the old version first**.
+Breeze on a Switch can move cheats to the new version for you, **if you prepare it before the update**.
 
 ## Before you update
 
 1. **Turn off automatic updates** for the game.
 2. Have its cheats in Breeze's own folder: in the Cheat Menu, press **Write Cheat to file** (right stick down).
-3. Start the game, load your save, then open Breeze.
-4. Open **Game Information** (**Y** on the main menu) and press Up to reach the last two lines. Wait until they say the **code dump** is done and the **update kit** is written.
+3. Start the game and **load your save**, then open Breeze. On the title screen it finds less.
+4. Open **Game Information** (**Y** on the main menu) and press **Prepare update kit** (**-**).
+5. Wait for the box that says the kit is ready. A small game takes a few seconds, a Unity game a few minutes the first time.
 
-![The last two lines when everything is saved](../images/cheatmove_00_code_saved.jpg)
+Breeze does nothing about updates unless you press this button. If you stop halfway, press it again later: finished steps are kept.
 
-Closing Breeze or the game too early throws the unfinished copy away. It starts again next time.
+!!! tip "Never forget it"
+    Turn on **Settings > Update kit reminder**. The Cheat Menu then tells you when a game has cheats but no kit. It is off unless you turn it on.
 
-!!! note "Unity games need one more thing"
-    If the kit line asks for the function map, open **Unity > IL2CPP map** and press **Build / Abort** (**X**) once. Wait on that screen until it is done. It is built once per version.
+!!! note "Breeze beta129.12 and older"
+    There is no button there. Breeze starts the work by itself when you open it. Press Up in **Game Information** to reach the last two lines, and wait until they say the **code dump** is done and the **update kit** is written. If the kit line asks for the function map, open **Unity > IL2CPP map** and press **Build / Abort** (**X**) once.
+
+    ![The last two lines when everything is saved](../images/cheatmove_00_code_saved.jpg)
 
 Now you can update.
 

@@ -118,10 +118,12 @@ A full memory copy cannot be B. Start from a range.
 
     Studio can also measure the bar for you:
 
-    1. Press **Compare with now, measure a bar...** under the step's picture.
+    1. Press **Compare with now, measure a bar or a pie...** under the step's picture.
     2. Drag a box over the whole bar, its empty part too.
     3. Look at the big bars below. The yellow line must be where the filled part ends. If it is not, drag it there.
     4. Press **Use in Roughly**, close the window, and press **Step** before the bar moves.
+
+    From Studio 0.32 it also measures a **pie**, a round or square icon that fills like the hand of a clock. Pick **pie** in that window and drag a box that just fits the icon. Older versions name the button **measure a bar...**.
 
     ![The Compare window: a step on the left, the game now on the right, and both bars measured below](../images/studio_compare_bar.jpg)
 

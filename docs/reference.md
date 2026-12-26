@@ -41,8 +41,8 @@ This guide keeps to what you need to get going. Everything else is in the full d
 
 | Tool | Version |
 |---|---|
-| Breeze | beta129.12 |
+| Breeze | beta129.13 |
 | Breezehand | 0.10.6 |
-| Breeze Studio | 0.31 |
+| Breeze Studio | 0.32 |
 | emuhost | 0.7m |
 | pchost | 0.9p |

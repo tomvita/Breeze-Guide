@@ -4,6 +4,13 @@ The newest changes come first. Every page also shows at the bottom when it was l
 
 To see what changed in the tools themselves, read the change lists of [Breeze](https://github.com/tomvita/Breeze-Beta/blob/master/CHANGELOG.md) and [Breeze Studio](https://github.com/tomvita/Breeze-Studio/blob/main/CHANGELOG.md).
 
+## 26 December 2026
+
+For Breeze beta129.13 and Breeze Studio 0.32.
+
+- Changed: [After a game update](use/updates.md). Breeze prepares for an update only when you press **Prepare update kit**. Press it before you update the game.
+- Changed: [The bar is about half full](make/unknown.md#the-bar-is-about-half-full). Studio also measures a pie, an icon that fills like a clock.
+
 ## 25 December 2026
 
 For Breeze beta129.12 and Breeze Studio 0.31.
